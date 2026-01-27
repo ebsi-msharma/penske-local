@@ -1,0 +1,342 @@
+:root {
+  --blue: #0b2c5f;
+  --orange: #f58220;
+  --border: #e2e2e2;
+  --light: #f7f8fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.nav a {
+  margin-left: 24px;
+  font-size: 14px;
+  color: #666;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  min-height: 320px;
+}
+
+.hero-left {
+  background: var(--orange);
+  padding: 60px 60px 60px 80px;
+  color: #fff;
+  clip-path: polygon(0 0, 85% 0, 100% 50%, 85% 100%, 0 100%);
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  margin: 0 0 20px;
+}
+
+.hero-left p {
+  max-width: 420px;
+  font-size: 16px;
+}
+
+.hero-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.hero-right img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+/* Benefits Banner */
+.benefits-banner {
+  display: flex;
+  align-items: stretch;
+  min-height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-left {
+  flex: 0 0 55%;
+  background: linear-gradient(135deg, #e87722 0%, #f39200 100%);
+  padding: 60px 80px 60px 80px;
+  color: #fff;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.banner-left::after {
+  content: '';
+  position: absolute;
+  right: -50px;
+  top: 0;
+  bottom: 0;
+  width: 150px;
+  background: linear-gradient(135deg, #e87722 0%, #f39200 100%);
+  clip-path: polygon(0 0, 70% 0, 100% 50%, 70% 100%, 0 100%);
+  z-index: 1;
+}
+
+.banner-left h1 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.banner-left p {
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0;
+  font-weight: 300;
+}
+
+.banner-right {
+  flex: 1;
+  position: relative;
+  background: linear-gradient(to right, #e6e9ec 0%, #f5f7fa 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-left {
+    clip-path: none;
+    padding: 40px 24px;
+  }
+  
+  .benefits-banner {
+    flex-direction: column;
+    min-height: auto;
+  }
+  
+  .banner-left {
+    flex: 0 0 auto;
+    padding: 40px 30px;
+  }
+  
+  .banner-left::after {
+    display: none;
+  }
+  
+  .banner-left h1 {
+    font-size: 36px;
+  }
+  
+  .banner-left p {
+    font-size: 15px;
+  }
+  
+  .banner-right {
+    min-height: 300px;
+  }
+  
+  .role-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .print-btn {
+    align-self: flex-end;
+  }
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+}
+
+/* Role Header */
+.role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+
+.role {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.print-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #E47D0E;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+
+.print-btn:hover {
+  background: #f5f5f5;
+  border-color: var(--blue);
+}
+
+.print-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+.print-btn span {
+  white-space: nowrap;
+}
+
+/* Accordion */
+.accordion {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.accordion-header {
+  padding: 14px 18px;
+  background: #fafafa;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.accordion-content {
+  display: none;
+  padding: 18px;
+  background: #fff;
+}
+
+.accordion.active .accordion-content {
+  display: block;
+}
+
+.accordion-header span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+  color: #333;
+}
+
+.accordion.active .accordion-header span {
+  transform: rotate(180deg);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #f1f3f6;
+  font-weight: 600;
+  text-align: center;
+}
+
+td:first-child {
+  font-weight: 500;
+}
+
+/* Job Info */
+.job-info {
+  max-width: 1100px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+/* Headings */
+h2, h2.section-title {
+  color: var(--blue);
+  margin-top: 50px;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+h3 {
+  margin-top: 30px;
+  margin-bottom: 8px;
+  font-size: 18px;
+  color: var(--blue);
+}
+
+/* Lists */
+ul {
+  padding-left: 18px;
+  margin-top: 8px;
+  margin-bottom: 25px;
+}
+
+ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* Footer */
+.footer {
+  background: var(--blue);
+  color: #fff;
+  padding: 25px;
+  font-size: 12px;
+  text-align: center;
+}

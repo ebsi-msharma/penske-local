@@ -1,0 +1,538 @@
+/**
+ * Admin Styles
+ */
+
+/* Dashboard Widgets */
+.benefits-dashboard-widgets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.benefits-widget {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.benefits-widget h2 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.benefits-stat {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2271b1;
+    margin: 0;
+}
+
+/* Quick Actions */
+.benefits-quick-actions {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f6f7f7;
+    border-radius: 4px;
+}
+
+.benefits-quick-actions h2 {
+    margin-top: 0;
+}
+
+.benefits-quick-actions .button {
+    margin-right: 10px;
+}
+
+/* Rule Builder */
+#rule-conditions-builder,
+#rule-actions-builder {
+    background: #f6f7f7;
+    padding: 20px;
+    border-radius: 4px;
+    min-height: 100px;
+}
+
+.condition-group,
+.action-group {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.condition-row,
+.action-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.condition-row:last-child,
+.action-row:last-child {
+    margin-bottom: 0;
+}
+
+.condition-row select,
+.condition-row input,
+.action-row select,
+.action-row input {
+    flex: 1;
+}
+
+.remove-condition,
+.remove-action {
+    background: #dc3232;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.remove-condition:hover,
+.remove-action:hover {
+    background: #a00;
+}
+
+.add-condition,
+.add-action {
+    margin-top: 10px;
+}
+
+/* Status badges */
+.status-active {
+    color: #00a32a;
+    font-weight: 600;
+}
+
+.status-inactive {
+    color: #999;
+    font-weight: 600;
+}
+
+/* Form table enhancements */
+.form-table th {
+    width: 200px;
+    font-weight: 600;
+}
+
+.form-table td p.description {
+    margin-top: 5px;
+    color: #646970;
+    font-style: italic;
+}
+
+/* Templates */
+.template-tokens {
+    background: #f6f7f7;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.template-tokens h4 {
+    margin: 0 0 10px;
+}
+
+.token-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.token-list li {
+    display: inline-block;
+    background: #2271b1;
+    color: #fff;
+    padding: 5px 10px;
+    margin: 0 5px 5px 0;
+    border-radius: 3px;
+    font-family: monospace;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.token-list li:hover {
+    background: #135e96;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .benefits-dashboard-widgets {
+        grid-template-columns: 1fr;
+    }
+    
+    .condition-row,
+    .action-row {
+        flex-direction: column;
+    }
+    
+    .benefits-modal-content {
+        width: 95%;
+        margin: 20px auto;
+    }
+}
+
+/* Modal Styles */
+.benefits-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999999;
+}
+
+.benefits-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+}
+
+.benefits-modal-content {
+    position: relative;
+    background: #fff;
+    width: 800px;
+    max-width: 90%;
+    max-height: 90vh;
+    margin: 50px auto;
+    border-radius: 4px;
+    box-shadow: 0 5px 50px rgba(0, 0, 0, 0.5);
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+}
+
+.benefits-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #ddd;
+    background: #f6f7f7;
+}
+
+.benefits-modal-header h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #1d2327;
+}
+
+.benefits-modal-close {
+    background: none;
+    border: none;
+    font-size: 32px;
+    line-height: 20px;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.benefits-modal-close:hover {
+    color: #000;
+}
+
+.benefits-modal-body {
+    padding: 25px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.benefits-modal-body .form-table {
+    margin: 0;
+}
+
+.benefits-modal-body .form-table th {
+    width: 180px;
+    padding: 15px 10px 15px 0;
+}
+
+.benefits-modal-body .form-table td {
+    padding: 15px 10px;
+}
+
+.benefits-modal-body .required {
+    color: #d63638;
+}
+
+.benefits-modal-body .description {
+    font-size: 13px;
+    color: #646970;
+    margin: 5px 0 0;
+}
+
+.benefits-modal-footer {
+    padding: 15px 25px;
+    border-top: 1px solid #ddd;
+    background: #f6f7f7;
+    text-align: right;
+}
+
+.benefits-modal-footer .button {
+    margin-left: 10px;
+}
+
+/* Modal Condition/Action Rows */
+#modal-rule-conditions .condition-row,
+#modal-rule-actions .action-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+#modal-rule-conditions .condition-row select,
+#modal-rule-conditions .condition-row input,
+#modal-rule-actions .action-row select,
+#modal-rule-actions .action-row input {
+    flex: 1;
+}
+
+.remove-condition-modal,
+.remove-action-modal {
+    background: #d63638;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.remove-condition-modal:hover,
+.remove-action-modal:hover {
+    background: #b32d2e;
+}
+
+/* Rules Data Table */
+.benefits-rules-table {
+    margin: 30px 0;
+    background: #fff;
+    padding: 0;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05);
+    overflow: visible;
+}
+
+.benefits-rules-table h2 {
+    margin: 0;
+    padding: 20px 20px 15px;
+    font-size: 20px;
+    color: #1d2327;
+    font-weight: 600;
+}
+
+.benefits-rules-table > div {
+    padding: 0 20px 20px;
+}
+
+#rules-datatable {
+    width: 100% !important;
+    border-collapse: collapse;
+}
+
+#rules-datatable thead th {
+    background: #2c2c2c;
+    color: #ffffff !important;
+    font-weight: 600;
+    padding: 16px 12px;
+    border: none !important;
+    font-size: 13px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+#rules-datatable tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+    background: #ffffff;
+    transition: background-color 0.2s ease;
+}
+
+#rules-datatable tbody tr:hover {
+    background: #fafafa !important;
+}
+
+#rules-datatable tbody tr:last-child {
+    border-bottom: none;
+}
+
+#rules-datatable tbody td {
+    padding: 16px 12px;
+    vertical-align: middle;
+    font-size: 14px;
+    color: #4a4a4a;
+    border: none !important;
+}
+
+#rules-datatable tbody td:first-child {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* Responsive controls */
+#rules-datatable tbody td.dtr-control {
+    cursor: pointer;
+}
+
+#rules-datatable tbody td.dtr-control:before {
+    color: #5b6cde;
+}
+
+/* Child row styling for responsive */
+#rules-datatable tbody tr.child {
+    background: #f8f9fa !important;
+}
+
+#rules-datatable tbody tr.child td {
+    padding: 10px 20px;
+}
+
+#rules-datatable tbody tr.child ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#rules-datatable tbody tr.child ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+#rules-datatable tbody tr.child ul li:last-child {
+    border-bottom: none;
+}
+
+#rules-datatable tbody tr.child ul li span.dtr-title {
+    font-weight: 600;
+    color: #2c2c2c;
+    display: inline-block;
+    min-width: 150px;
+}
+
+#rules-datatable tbody tr.child ul li span.dtr-data {
+    color: #4a4a4a;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-badge.status-active {
+    background: #d1f4e0;
+    color: #0d9488;
+}
+
+.status-badge.status-inactive {
+    background: #ffe5d3;
+    color: #f97316;
+}
+
+.actions-column {
+    white-space: nowrap;
+}
+
+.button-icon {
+    background: transparent;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    margin: 0 2px;
+}
+
+.button-icon .dashicons {
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+.button-icon.edit-rule {
+    color: #5b6cde;
+}
+
+.button-icon.edit-rule:hover {
+    background: #f0f4ff;
+    color: #4257c4;
+}
+
+.button-icon.delete-rule {
+    color: #ef4444;
+}
+
+.button-icon.delete-rule:hover {
+    background: #fef2f2;
+    color: #dc2626;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px 20px !important;
+    color: #646970;
+    font-style: italic;
+}
+
+/* DataTables Custom Styling */
+.dataTables_wrapper .dataTables_length,
+.dataTables_wrapper .dataTables_filter {
+    margin-bottom: 15px;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    padding: 4px 8px;
+    border: 1px solid #8c8f94;
+    border-radius: 3px;
+}
+
+.dataTables_wrapper .dataTables_filter input {
+    padding: 4px 8px;
+    border: 1px solid #8c8f94;
+    border-radius: 3px;
+    margin-left: 5px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 5px 10px;
+    margin: 0 2px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #f6f7f7;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #2271b1;
+    color: #fff !important;
+    border-color: #2271b1;
+}

@@ -1,0 +1,73 @@
+# Benefits Rule Engine
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Benefits Rule Engine 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.penskeautomotive.com/\n"
+"POT-Creation-Date: 2026-01-20 00:00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: benefits-rule-engine.php
+msgid "Benefits Rule Engine"
+msgstr ""
+
+msgid "A comprehensive rule-based engine for managing and displaying employee benefits dynamically"
+msgstr ""
+
+#: includes/admin/class-admin.php
+msgid "Benefits Rule Engine Dashboard"
+msgstr ""
+
+msgid "Active Rules"
+msgstr ""
+
+msgid "Total Templates"
+msgstr ""
+
+msgid "Recent Executions"
+msgstr ""
+
+#: includes/admin/class-rules-ui.php
+msgid "Add New Rule"
+msgstr ""
+
+msgid "Edit Rule"
+msgstr ""
+
+msgid "Rules"
+msgstr ""
+
+#: includes/admin/class-templates-ui.php
+msgid "Add New Template"
+msgstr ""
+
+msgid "Edit Template"
+msgstr ""
+
+msgid "Templates"
+msgstr ""
+
+#: includes/admin/class-settings.php
+msgid "Benefits Rule Engine Settings"
+msgstr ""
+
+msgid "API Configuration"
+msgstr ""
+
+msgid "Cache Settings"
+msgstr ""
+
+msgid "Logging"
+msgstr ""
+
+#: includes/frontend/class-shortcodes.php
+msgid "Please log in to view your benefits."
+msgstr ""
+
+msgid "Error loading benefits"
+msgstr ""
+
+msgid "Please log in to view benefit details."
+msgstr ""

@@ -1,0 +1,76 @@
+{
+  "version": "1.0.0",
+  "fields": {
+    "user": {
+      "id": "integer",
+      "username": "string",
+      "email": "email",
+      "role": "string",
+      "display_name": "string"
+    },
+    "meta": {
+      "employee_id": "string",
+      "department": "string",
+      "location": "string",
+      "hire_date": "date",
+      "job_title": "string",
+      "salary_band": "string"
+    },
+    "session": {
+      "ip": "string",
+      "user_agent": "string",
+      "timestamp": "integer"
+    },
+    "request": {
+      "page_id": "integer",
+      "page_type": "string",
+      "is_mobile": "boolean"
+    }
+  },
+  "operators": {
+    "string": [
+      "equals",
+      "not_equals",
+      "contains",
+      "not_contains",
+      "starts_with",
+      "ends_with",
+      "in",
+      "not_in"
+    ],
+    "integer": [
+      "equals",
+      "not_equals",
+      "greater_than",
+      "less_than",
+      "greater_than_or_equal",
+      "less_than_or_equal",
+      "in",
+      "not_in"
+    ],
+    "boolean": [
+      "equals",
+      "not_equals"
+    ],
+    "date": [
+      "equals",
+      "not_equals",
+      "after",
+      "before",
+      "between"
+    ]
+  },
+  "logic_operators": [
+    "AND",
+    "OR"
+  ],
+  "action_types": [
+    "show_template",
+    "assign_benefit",
+    "send_notification",
+    "redirect",
+    "set_variable",
+    "trigger_webhook",
+    "custom"
+  ]
+}
